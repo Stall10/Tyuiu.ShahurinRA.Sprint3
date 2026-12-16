@@ -16,6 +16,6 @@ internal class Program
         Console.WriteLine("* S = sum(k=1..20) ((a^k + 1/2) * cos(k)), a = 0.5");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().GetSumSeries(0.5, 1, 20);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G17"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
     }
 }

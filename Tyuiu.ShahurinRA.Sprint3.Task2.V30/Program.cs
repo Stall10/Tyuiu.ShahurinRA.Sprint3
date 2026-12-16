@@ -16,6 +16,6 @@ internal class Program
         Console.WriteLine("* P = product(i=1..11) (x^2 * i) + 2, x = 0.25");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().GetMultiplySeries(0.25, 1, 11);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G17"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
     }
 }

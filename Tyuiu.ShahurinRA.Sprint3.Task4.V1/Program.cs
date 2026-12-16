@@ -16,6 +16,6 @@ internal class Program
         Console.WriteLine("* Sum sin(x)/x for x = -5..5; stop when x = 0");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().Calculate(-5, 5);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G17"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
     }
 }

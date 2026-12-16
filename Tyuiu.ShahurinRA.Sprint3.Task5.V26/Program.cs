@@ -16,6 +16,6 @@ internal class Program
         Console.WriteLine("* S = sum(i=1..3) sum(k=1..13) (x^k + sin(k)), x = 2");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().GetSumSumSeries(2, 1, 1, 3, 13);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G17"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
     }
 }

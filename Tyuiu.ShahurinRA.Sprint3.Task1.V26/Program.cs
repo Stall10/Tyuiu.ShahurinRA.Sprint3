@@ -16,6 +16,6 @@ internal class Program
         Console.WriteLine("* S = sum(k=1..8) (6 / n^k)^2, n = 5");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().GetSumSeries(5, 1, 8);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G17"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
     }
 }

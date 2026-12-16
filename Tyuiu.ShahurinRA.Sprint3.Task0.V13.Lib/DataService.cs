@@ -9,6 +9,6 @@ public class DataService : ISprint3Task0V13
         double sum = 0;
         for (int k = startValue; k <= stopValue; k++)
             sum += (Math.Pow(value, k) + 0.5) * Math.Cos(k);
-        return sum;
+        return Math.Round(sum, 3);
     }
 }
