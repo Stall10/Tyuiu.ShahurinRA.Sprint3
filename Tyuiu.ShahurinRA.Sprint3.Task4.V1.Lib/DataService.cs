@@ -13,6 +13,6 @@ public class DataService : ISprint3Task4V1
                 break;
             sum += Math.Sin(x) / x;
         }
-        return sum;
+        return Math.Round(sum, 3);
     }
 }
