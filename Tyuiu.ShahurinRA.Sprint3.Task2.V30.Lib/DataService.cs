@@ -9,15 +9,15 @@ public class DataService : ISprint3Task2V30
         double product = 1;
         int i = startValue;
         if (startValue > stopValue)
-            return product + 2;
+            return product;
 
         do
         {
-            product *= Math.Pow(value, 2) * i;
+            product *= Math.Pow(value, 2) * i + 2;
             i++;
         }
         while (i <= stopValue);
 
-        return product + 2;
+        return Math.Round(product, 3);
     }
 }

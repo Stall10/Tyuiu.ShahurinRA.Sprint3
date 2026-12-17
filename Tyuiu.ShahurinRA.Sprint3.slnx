@@ -29,9 +29,14 @@
     <Project Path="Tyuiu.ShahurinRA.Sprint3.Task5.V26.Test/Tyuiu.ShahurinRA.Sprint3.Task5.V26.Test.csproj" />
     <Project Path="Tyuiu.ShahurinRA.Sprint3.Task5.V26/Tyuiu.ShahurinRA.Sprint3.Task5.V26.csproj" />
   </Folder>
-  <Folder Name="/Task7/">
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint3.Task6.V17.Lib/Tyuiu.ShahurinRA.Sprint3.Task6.V17.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint3.Task6.V17.Test/Tyuiu.ShahurinRA.Sprint3.Task6.V17.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint3.Task6.V17/Tyuiu.ShahurinRA.Sprint3.Task6.V17.csproj" />
+  </Folder>  <Folder Name="/Task7/">
     <Project Path="Tyuiu.ShahurinRA.Sprint3.Task7.V11.Lib/Tyuiu.ShahurinRA.Sprint3.Task7.V11.Lib.csproj" />
     <Project Path="Tyuiu.ShahurinRA.Sprint3.Task7.V11.Test/Tyuiu.ShahurinRA.Sprint3.Task7.V11.Test.csproj" />
     <Project Path="Tyuiu.ShahurinRA.Sprint3.Task7.V11/Tyuiu.ShahurinRA.Sprint3.Task7.V11.csproj" />
   </Folder>
 </Solution>
+

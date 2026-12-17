@@ -13,9 +13,10 @@ internal class Program
         Console.WriteLine("* Спринт #3 | Алгоритмы циклической структуры | Задание #3.2 | Вариант 30 *");
         Console.WriteLine("* Выполнил: Шахурин Роман Алексеевич | ИБКСб-26-1                         *");
         Console.WriteLine("***************************************************************************");
-        Console.WriteLine("* P = product(i=1..11) (x^2 * i) + 2, x = 0.25");
+        Console.WriteLine("* P = product(i=1..11) (x^2 * i + 2), x = 0.25");
         Console.WriteLine("***************************************************************************\n");
         var result = new DataService().GetMultiplySeries(0.25, 1, 11);
-        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("G3"));
+        Console.WriteLine("* РЕЗУЛЬТАТ: " + result.ToString("F3"));
     }
 }
+

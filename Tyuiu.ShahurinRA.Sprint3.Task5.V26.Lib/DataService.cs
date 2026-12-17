@@ -10,6 +10,6 @@ public class DataService : ISprint3Task5V26
         for (int i = startValue1; i <= stopValue1; i++)
             for (int k = startValue2; k <= stopValue2; k++)
                 sum += Math.Pow(x, k) + Math.Sin(k);
-        return sum;
+        return Math.Round(sum, 3);
     }
 }

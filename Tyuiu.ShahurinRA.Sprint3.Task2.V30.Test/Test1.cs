@@ -8,6 +8,7 @@ public sealed class Test1
     [TestMethod]
     public void Calculation_ReturnsExpectedResult()
     {
-        var result = new DataService().GetMultiplySeries(0.25, 1, 11); Assert.AreEqual(2.000002269007382, result, 1e-12);
+        var result = new DataService().GetMultiplySeries(0.25, 1, 11); Assert.AreEqual(13051.34, result, 1e-12);
     }
 }
+

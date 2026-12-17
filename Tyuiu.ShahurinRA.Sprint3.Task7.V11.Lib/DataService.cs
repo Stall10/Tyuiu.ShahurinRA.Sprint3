@@ -10,7 +10,7 @@ public class DataService : ISprint3Task7V11
         for (int x = startValue; x <= stopValue; x++)
         {
             double value = 0;
-            int denominator = 2 * x - 2;
+            int denominator = 2 - 2 * x;
             if (denominator != 0)
                 value = Math.Cos(x) + Math.Sin(x) / denominator - 4 * x;
             result[x - startValue] = Math.Round(value, 2);
@@ -18,3 +18,4 @@ public class DataService : ISprint3Task7V11
         return result;
     }
 }
+
